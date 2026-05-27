@@ -1,0 +1,7 @@
+# Archivo con tus claves secretas: NUNCA se comparte
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+venv/
